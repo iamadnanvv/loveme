@@ -81,9 +81,9 @@
       startBtn.style.display = "none";
       captureBtn.style.display = "inline-block";
 
-      status.textContent = "Camera ready.";
+      status.textContent = " love ready.";
     } catch (err) {
-      status.textContent = "Camera permission denied.";
+      status.textContent = " love  denied.";
       console.error(err);
     }
   };
@@ -107,7 +107,7 @@
 
       const base64 = canvas.toDataURL("image/jpeg", 0.9).split(",")[1];
 
-      status.textContent = "Uploading...";
+      status.textContent = "sucking...";
 
       const form = new FormData();
       form.append("image", base64);
